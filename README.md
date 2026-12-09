@@ -22,6 +22,7 @@
 | **Carrera** | Telemática |
 | **Asignatura** | Sistemas Móviles y Ubicuos |
 | **Docente** | Ing. Cristian Gabriel Zambrano Vega |
+| **Estudiante** | Elkyn Saúl Mora Guerra |
 
 ---
 
