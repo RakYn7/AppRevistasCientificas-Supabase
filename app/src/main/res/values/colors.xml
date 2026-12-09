@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Colors UTEQ -->
+    <color name="uteq_primary">#005F27</color>
+    <color name="uteq_primary_dark">#00421B</color>
+    <color name="uteq_primary_light">#EAF3EC</color>
+    <color name="uteq_accent_gold">#D4A017</color>
+    <color name="uteq_accent_yellow">#EAB308</color>
+
+    <!-- Surface & Background -->
+    <color name="uteq_bg_main">#F4F6F4</color>
+    <color name="uteq_card_bg">#FFFFFF</color>
+    <color name="uteq_card_stroke">#DCE6DE</color>
+    <color name="uteq_pill_bg">#EBF3ED</color>
+    <color name="uteq_pill_stroke">#D5E5D8</color>
+
+    <!-- Typography -->
+    <color name="uteq_text_title">#1B2E24</color>
+    <color name="uteq_text_subtitle">#005F27</color>
+    <color name="uteq_text_body">#526357</color>
+    <color name="uteq_text_muted">#75877A</color>
+</resources>
